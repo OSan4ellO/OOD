@@ -1,0 +1,15 @@
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\AddShapeState.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\AddShapeState.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\Application.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\CircleAdapter.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\CircleAdapter.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Command.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\Command.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\DragState.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\DragState.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\FillState.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\FillState.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\main.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\main.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Parser.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\Parser.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\RectangleAdapter.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\RectangleAdapter.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\SelectionManager.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\SelectionManager.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\ShapeComposite.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\ShapeComposite.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\ShapeFactory.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\ShapeFactory.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\StyleManager.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\StyleManager.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\TriangleAdapter.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\TriangleAdapter.obj
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\UIManager.cpp;C:\Users\0Shur\Desktop\OOD\lab1\lab1\x64\Debug\UIManager.obj

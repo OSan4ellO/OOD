@@ -1,0 +1,21 @@
+﻿  Application.cpp
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(124,28): warning C4244: return: преобразование "T" в "float", возможна потеря данных
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(124,28): warning C4244:         with
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(124,28): warning C4244:         [
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(124,28): warning C4244:             T=unsigned int
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(124,28): warning C4244:         ]
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(129,28): warning C4244: return: преобразование "T" в "float", возможна потеря данных
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(129,28): warning C4244:         with
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(129,28): warning C4244:         [
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(129,28): warning C4244:             T=unsigned int
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\Application.cpp(129,28): warning C4244:         ]
+  CircleAdapter.cpp
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\CircleAdapter.cpp(13,14): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\CircleAdapter.cpp(15,27): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\CircleAdapter.cpp(15,23): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  UIManager.cpp
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\UIManager.cpp(13,48): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\UIManager.cpp(46,48): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+C:\Users\0Shur\Desktop\OOD\lab1\lab1\UIManager.cpp(64,48): warning C4244: аргумент: преобразование "int" в "float", возможна потеря данных
+  Создание кода...
+  lab1.vcxproj -> C:\Users\0Shur\Desktop\OOD\lab1\x64\Debug\lab1.exe

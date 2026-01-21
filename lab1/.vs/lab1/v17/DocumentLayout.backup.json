@@ -1,0 +1,289 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\FillState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\FillState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Shape.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\Shape.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\AddShapeState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\AddShapeState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\AddShapeState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\AddShapeState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\Application.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\FillState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\FillState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\CircleAdapter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\CircleAdapter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Application.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\Application.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Command.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\Command.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\DragState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\DragState.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Command.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\Command.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\DragState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\DragState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ToolState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\ToolState.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ShapeComposite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\ShapeComposite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ShapeComposite.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E08C466E-AFD1-47DC-B231-3B202E07F5D5}|lab1\\lab1.vcxproj|solutionrelative:lab1\\ShapeComposite.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shape.h",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Shape.h",
+              "RelativeDocumentMoniker": "lab1\\Shape.h",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Shape.h",
+              "RelativeToolTip": "lab1\\Shape.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBQAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-20T08:24:27.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Application.cpp",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Application.cpp",
+              "RelativeDocumentMoniker": "lab1\\Application.cpp",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Application.cpp",
+              "RelativeToolTip": "lab1\\Application.cpp",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAkwHAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-20T07:55:37.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddShapeState.cpp",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\AddShapeState.cpp",
+              "RelativeDocumentMoniker": "lab1\\AddShapeState.cpp",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\AddShapeState.cpp",
+              "RelativeToolTip": "lab1\\AddShapeState.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-20T07:54:14.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddShapeState.h",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\AddShapeState.h",
+              "RelativeDocumentMoniker": "lab1\\AddShapeState.h",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\AddShapeState.h",
+              "RelativeToolTip": "lab1\\AddShapeState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-20T07:54:06.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FillState.cpp",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\FillState.cpp",
+              "RelativeDocumentMoniker": "lab1\\FillState.cpp",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\FillState.cpp",
+              "RelativeToolTip": "lab1\\FillState.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-20T07:53:58.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FillState.h",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\FillState.h",
+              "RelativeDocumentMoniker": "lab1\\FillState.h",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\FillState.h",
+              "RelativeToolTip": "lab1\\FillState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-20T07:53:50.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DragState.cpp",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\DragState.cpp",
+              "RelativeDocumentMoniker": "lab1\\DragState.cpp",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\DragState.cpp",
+              "RelativeToolTip": "lab1\\DragState.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-20T07:53:38.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CircleAdapter.cpp",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\CircleAdapter.cpp",
+              "RelativeDocumentMoniker": "lab1\\CircleAdapter.cpp",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\CircleAdapter.cpp",
+              "RelativeToolTip": "lab1\\CircleAdapter.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-20T07:50:06.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Command.cpp",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Command.cpp",
+              "RelativeDocumentMoniker": "lab1\\Command.cpp",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Command.cpp",
+              "RelativeToolTip": "lab1\\Command.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-20T07:54:30.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Application.h",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Application.h",
+              "RelativeDocumentMoniker": "lab1\\Application.h",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Application.h",
+              "RelativeToolTip": "lab1\\Application.h",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-20T07:54:41.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Command.h",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Command.h",
+              "RelativeDocumentMoniker": "lab1\\Command.h",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\Command.h",
+              "RelativeToolTip": "lab1\\Command.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-20T07:54:24.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\main.cpp",
+              "RelativeDocumentMoniker": "lab1\\main.cpp",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\main.cpp",
+              "RelativeToolTip": "lab1\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-20T07:55:46.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DragState.h",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\DragState.h",
+              "RelativeDocumentMoniker": "lab1\\DragState.h",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\DragState.h",
+              "RelativeToolTip": "lab1\\DragState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-20T07:53:32.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ToolState.h",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ToolState.h",
+              "RelativeDocumentMoniker": "lab1\\ToolState.h",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ToolState.h",
+              "RelativeToolTip": "lab1\\ToolState.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-20T07:53:17.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ShapeComposite.cpp",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ShapeComposite.cpp",
+              "RelativeDocumentMoniker": "lab1\\ShapeComposite.cpp",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ShapeComposite.cpp",
+              "RelativeToolTip": "lab1\\ShapeComposite.cpp",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAIwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-20T07:49:47.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ShapeComposite.h",
+              "DocumentMoniker": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ShapeComposite.h",
+              "RelativeDocumentMoniker": "lab1\\ShapeComposite.h",
+              "ToolTip": "C:\\Users\\0Shur\\Desktop\\OOD\\lab1\\lab1\\ShapeComposite.h",
+              "RelativeToolTip": "lab1\\ShapeComposite.h",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-20T07:49:39.845Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
